@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YU11 Sneaker Customizer | Premium</title>
+    <!-- Подключение современного шрифта -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Стили приложения -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Левая часть: 3D Сцена / 2D Превью -->
+        <main class="preview-section">
+            <div class="sneaker-stage">
+                <!-- Отражение/свечение под кроссовком -->
+                <div class="stage-glow"></div>
+                
+                <div class="sneaker-model">
+                    <!-- Все слои кроссовка будут отрисованы здесь. -->
+                    <div class="sneaker-part" id="part-sole" data-name="sole"></div>
+                    <div class="sneaker-part" id="part-lining" data-name="lining"></div>
+                    <div class="sneaker-part" id="part-mesh" data-name="mesh"></div>
+                    <div class="sneaker-part" id="part-leather" data-name="leather"></div>
+                    <div class="sneaker-part" id="part-film" data-name="film"></div>
+                </div>
+            </div>
+            <div class="branding">
+                <h1>MODEL: YU11</h1>
+                <p>Limited Custom Edition</p>
+            </div>
+        </main>
+
+        <!-- Правая часть: Панель управления -->
+        <aside class="controls-panel glass">
+            <header class="panel-header">
+                <h2>Конструктор</h2>
+                <p>Выберите деталь и примените цвет</p>
+            </header>
+
+            <div class="tabs-container" id="parts-tabs">
+                <!-- Вкладки деталей генерируются JS -->
+            </div>
+
+            <div class="color-palette-section">
+                <h3>Палитра цветов</h3>
+                <div class="colors-grid" id="colors-grid">
+                    <!-- Цвета генерируются JS -->
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn-primary" id="btn-save">
+                    Сохранить дизайн
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
